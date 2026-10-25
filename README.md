@@ -2,6 +2,35 @@
 
 > **Create & fund a GitHub bounty in 15 seconds** — no account, no KYC, no friction.
 
+## Présentation en français
+
+UBounty.ai est une démo de plateforme de bounties pour relier des tâches GitHub à des paiements en cryptomonnaie. Le parcours décrit comprend l’analyse d’une issue, le financement d’un bounty, son attribution et le paiement d’un développeur.
+
+### À quoi ça sert, et pourquoi ?
+
+Le projet illustre comment structurer une récompense autour d’une tâche open source, avec les étapes visibles pour le créateur et le contributeur.
+
+### Exemple
+
+Créer une issue de démonstration, examiner l’analyse proposée, vérifier les conditions et simuler les étapes de financement et de réclamation décrites dans le guide.
+
+**Important :** il s’agit d’une démo. Vérifier les contrats, le réseau, les frais, les protections et les conditions avant tout transfert réel ; ne pas interpréter les slogans du README comme une garantie de sécurité ou de résultat.
+
+## English — overview
+
+UBounty.ai is a bounty-platform demo connecting GitHub tasks with cryptocurrency payments. The documented flow covers issue analysis, bounty funding, allocation and a developer claim.
+
+### What is it for, and why?
+
+It illustrates how a reward can be organized around an open-source task, with steps for both the project owner and the contributor.
+
+### Example
+
+Create a demo issue, review the proposed analysis and simulate the funding and claim flow described in the guide.
+
+**Important:** this is a demo. Verify contracts, network, fees, safeguards and terms before any real transfer; README slogans are not a guarantee of security or outcomes.
+
+
 ---
 
 ## Table of Contents
